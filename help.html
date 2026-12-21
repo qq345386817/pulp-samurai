@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help Center &amp; Safety Guide — Pulp Samurai</title>
+  <meta name="description" content="Complete setup, controls, Bonjour pairing troubleshooting, and 6-point physical safety guide for Pulp Samurai on Apple Vision Pro, Mac, Apple TV, and iPhone." />
+  <link rel="canonical" href="https://pulp-samurai.luopeike.com/help.html" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon icon-light" src="assets/images/icon-light-256.png" alt="Pulp Samurai icon" />
+        <img class="brand-icon icon-dark" src="assets/images/icon-dark-256.png" alt="Pulp Samurai icon" />
+        <span>Pulp Samurai</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#platforms" data-i18n="nav.platforms">Platforms</a>
+        <a href="index.html#safety" data-i18n="nav.safety">Safety</a>
+        <a href="help.html" class="active" data-i18n="nav.help">Help</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+      </nav>
+      <div class="nav-controls">
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="zh-Hans">简体中文</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es-MX">Español</option>
+        </select>
+        <button id="themeToggle" class="theme-btn" type="button">◐ Auto</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-hero">
+      <span class="eyebrow" data-i18n="nav.help">Help</span>
+      <h1 data-i18n="help.title">Help Center &amp; Safety Guide</h1>
+      <p data-i18n="help.sub">Everything you need for safe play, iPhone Bonjour pairing, controls across all 4 platforms, and troubleshooting.</p>
+    </div>
+
+    <div class="doc-body">
+      <article id="safety" class="doc-card" style="border-color: color-mix(in srgb, var(--amber) 45%, transparent);">
+        <h2>6-Point Physical &amp; Environment Safety Guide</h2>
+        <p>Please check your surroundings for 5 seconds before every session. Pulp Samurai is designed for smooth wrist flicks—never violent swings.</p>
+        <ul>
+          <li><strong>1. Clear 2m × 2m Around You:</strong> Move away from TVs, monitors, glass doors, ceiling lamps, coffee tables, pets, and bystanders.</li>
+          <li><strong>2. Wrist Strap &amp; Firm Grip:</strong> When using iPhone as a motion hilt, always attach a wrist strap or lanyard and hold tightly. Never let go or hurl your phone toward objects or people.</li>
+          <li><strong>3. Spatial Awareness on Vision Pro:</strong> Play on a flat, obstacle-free floor away from stairs and balconies. Pause immediately if the passthrough safety ring appears.</li>
+          <li><strong>4. Two-Player Safe Spacing (1.5m+):</strong> In Couch Co-op or 60s Versus, stand at least 1.5 meters apart with separate swing lanes to prevent colliding arms, phones, or headsets.</li>
+          <li><strong>5. Rest Breaks &amp; Accessibility No-Duck:</strong> Stop immediately if you feel dizzy, eye strain, or wrist soreness. Enable <em>No-Duck Accessibility Mode</em> in Settings to slice overhead beams without bending down.</li>
+          <li><strong>6. Adult Supervision:</strong> Children should play only under adult supervision after clearing the area and securing a wrist strap.</li>
+        </ul>
+      </article>
+
+      <article class="doc-card">
+        <h2>Pairing Your iPhone Motion Hilt (Bonjour + 100Hz UDP)</h2>
+        <ul>
+          <li>Ensure your iPhone and your host device (Vision Pro, Mac, or Apple TV) are connected to the same Wi-Fi network.</li>
+          <li>Allow <strong>Local Network</strong> access when prompted by iOS / macOS / tvOS / visionOS.</li>
+          <li>Open Pulp Samurai on your host first, then open Pulp Samurai on iPhone, read and toggle the Safety Checklist, and tap your host under <em>Nearby Pulp Samurai Hosts</em>.</li>
+          <li>If automatic discovery doesn’t appear on a restricted guest Wi-Fi, expand <strong>Manual Host IP</strong> and enter the host’s local IP address (default UDP port <code>29876</code>).</li>
+          <li>In combat, bottom buttons (<em>Calibrate</em> and <em>Disconnect</em>) require a continuous <strong>1.5-second hold</strong> to prevent accidental palm taps.</li>
+        </ul>
+      </article>
+
+      <article class="doc-card">
+        <h2>Platform Controls</h2>
+        <h3>Apple Vision Pro</h3>
+        <p>Hand tracking anchors your blade automatically (with optional iPhone hilt pairing). Flip your non-dominant palm upward or pinch the sanctuary pill to open the menu, change immersion modes (Progressive / Full 360° / Wall Portal), or start SharePlay.</p>
+        <h3>Mac</h3>
+        <p>Drag across the viewport with your mouse or trackpad to slash. Press <code>A</code>/<code>D</code> (or Arrow keys) to lean left/right, <code>S</code>/Down to duck, <code>Space</code>/<code>Q</code>/<code>E</code> for directional strikes, and <code>Esc</code> or <code>⌘M</code> for the Dojo Menu.</p>
+        <h3>Apple TV</h3>
+        <p>Tap Select on Siri Remote to slash, press Left/Right/Down to dodge, Up for diagonal slash, and Play/Pause to open the Living-Room Dojo Menu. Extended gamepads (DualSense, Xbox, MFi) use the right thumbstick for 4-way directional cuts and left stick for dodges.</p>
+        <h3>iPhone Motion Hilt</h3>
+        <p>Mirror the ergonomic one-handed thumb-arc deck between Right Hand and Left Hand in one tap. Switch unlocked weapons, jump stages, pause, and dodge from the lower thumb drawer while swinging naturally.</p>
+      </article>
+
+      <article class="doc-card">
+        <h2>Purchases, Restore &amp; Contact Support</h2>
+        <p>Stages 1 &amp; 2 are free forever. The optional one-time <strong>Full Game Unlock</strong> unlocks all 6 realms, Endless mode, Game Center leaderboards, and all 5 weapon tiers with Family Sharing. Tap <strong>Restore Purchases</strong> on any device signed into the same Apple Account.</p>
+        <p>Need help or found a bug? Email us anytime at <a href="mailto:cameoshell09@gmail.com">cameoshell09@gmail.com</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.note">Universal Bundle ID: com.luopeike.pulpsamurai · Contact: cameoshell09@gmail.com</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="help.html" data-i18n="nav.help">Help</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="mailto:cameoshell09@gmail.com">cameoshell09@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

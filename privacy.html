@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Pulp Samurai</title>
+  <meta name="description" content="Privacy Policy for Pulp Samurai (com.luopeike.pulpsamurai). Zero ads, zero third-party tracking, and 100% on-device sensor and local network processing." />
+  <link rel="canonical" href="https://pulp-samurai.luopeike.com/privacy.html" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/i18n.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon icon-light" src="assets/images/icon-light-256.png" alt="Pulp Samurai icon" />
+        <img class="brand-icon icon-dark" src="assets/images/icon-dark-256.png" alt="Pulp Samurai icon" />
+        <span>Pulp Samurai</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html#platforms" data-i18n="nav.platforms">Platforms</a>
+        <a href="index.html#safety" data-i18n="nav.safety">Safety</a>
+        <a href="help.html" data-i18n="nav.help">Help</a>
+        <a href="privacy.html" class="active" data-i18n="nav.privacy">Privacy</a>
+      </nav>
+      <div class="nav-controls">
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="zh-Hans">简体中文</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es-MX">Español</option>
+        </select>
+        <button id="themeToggle" class="theme-btn" type="button">◐ Auto</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="doc-hero">
+      <span class="eyebrow" data-i18n="nav.privacy">Privacy</span>
+      <h1 data-i18n="privacy.title">Privacy Policy</h1>
+      <p data-i18n="privacy.sub">Effective December 21, 2026 · Zero ads, zero tracking, zero personal data sold or uploaded to developer servers.</p>
+    </div>
+
+    <div class="doc-body">
+      <article class="doc-card">
+        <h2>1. Summary</h2>
+        <p><strong>Pulp Samurai</strong> (Bundle ID: <code>com.luopeike.pulpsamurai</code>, developed by Peike Luo) does not collect, store on external servers, sell, or share personal data. There are no user accounts, no third-party analytics SDKs, and no advertising frameworks.</p>
+      </article>
+
+      <article class="doc-card">
+        <h2>2. Device Sensors &amp; Permissions</h2>
+        <ul>
+          <li><strong>Motion &amp; Gyroscope (iOS):</strong> Used exclusively on-device and sent locally over your Wi-Fi UDP link to your paired Pulp Samurai host to mirror sword movement in real time. Motion samples are never recorded or uploaded.</li>
+          <li><strong>Hand Tracking (Apple Vision Pro):</strong> Processed locally by Apple visionOS / ARKit strictly to anchor your virtual blade and detect palm-up menu gestures. No imagery or skeletal data leaves your headset.</li>
+          <li><strong>Local Network &amp; Bonjour (<code>_pulpsamurai._udp</code>):</strong> Used solely to discover and connect your own Apple devices on the same local Wi-Fi network for motion sync, remote controls, and post-run share poster transfer.</li>
+        </ul>
+      </article>
+
+      <article class="doc-card">
+        <h2>3. Apple Services (StoreKit, Game Center &amp; SharePlay)</h2>
+        <ul>
+          <li><strong>In-App Purchases (StoreKit 2):</strong> Payments and receipts are processed exclusively by Apple. We never see your payment information.</li>
+          <li><strong>Game Center (Optional):</strong> When you sign in to Game Center, high scores and achievements are managed directly by Apple under Apple’s Privacy Policy.</li>
+          <li><strong>FaceTime SharePlay (Optional):</strong> Remote multiplayer state travels directly between participants over Apple’s encrypted GroupActivities session.</li>
+        </ul>
+      </article>
+
+      <article class="doc-card">
+        <h2>4. Local Storage &amp; Children’s Privacy</h2>
+        <p>Game progress, stars, unlocked weapons, dominant-hand preference, and safety-notice confirmation are stored locally in standard on-device storage (<code>UserDefaults</code>) and can be reset anytime inside Settings. Because Pulp Samurai collects zero personal data, it complies cleanly with children’s privacy principles including COPPA and GDPR-K.</p>
+      </article>
+
+      <article class="doc-card">
+        <h2>5. Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact Peike Luo at <a href="mailto:cameoshell09@gmail.com">cameoshell09@gmail.com</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.note">Universal Bundle ID: com.luopeike.pulpsamurai · Contact: cameoshell09@gmail.com</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="help.html" data-i18n="nav.help">Help</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="mailto:cameoshell09@gmail.com">cameoshell09@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

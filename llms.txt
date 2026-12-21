@@ -1,0 +1,11 @@
+# Pulp Samurai
+
+> Spatial & motion-controlled blade-slicing action game for Apple Vision Pro, Mac, Apple TV, and iPhone (100Hz physical motion hilt).
+
+- Official website: https://pulp-samurai.luopeike.com/
+- Help & Safety Guide: https://pulp-samurai.luopeike.com/help.html
+- Privacy Policy: https://pulp-samurai.luopeike.com/privacy.html
+- Support & Privacy Contact: cameoshell09@gmail.com
+- Bundle ID: com.luopeike.pulpsamurai (Universal Purchase across Apple platforms)
+- Pricing: Stages 1 & 2 free forever; optional one-time Full Game Unlock with Family Sharing. Zero ads, zero tracking.
+- Locales: en, zh-Hans, zh-Hant, ja, ko, de, fr, es-MX

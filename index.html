@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulp Samurai — Spatial &amp; Motion Blade Game for Apple Vision Pro, Mac, Apple TV &amp; iPhone</title>
+  <meta name="description" content="Turn your iPhone into a 100Hz haptic motion blade across Apple Vision Pro, Mac, and Apple TV. 6 global warrior realms, 5 evolving weapon tiers, zero ads, one-time unlock." />
+  <meta property="og:site_name" content="Pulp Samurai" />
+  <meta property="og:title" content="Pulp Samurai — Spatial &amp; Motion Blade Action" />
+  <meta property="og:description" content="Slice across 6 global warrior realms on Vision Pro, Mac, and Apple TV with your iPhone as a 100Hz motion hilt. Try stages 1–2 free." />
+  <meta property="og:url" content="https://pulp-samurai.luopeike.com/" />
+  <meta property="og:image" content="https://pulp-samurai.luopeike.com/assets/images/og-cover.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://pulp-samurai.luopeike.com/" />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/images/icon-light-256.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon icon-light" src="assets/images/icon-light-256.png" alt="Pulp Samurai icon" />
+        <img class="brand-icon icon-dark" src="assets/images/icon-dark-256.png" alt="Pulp Samurai icon" />
+        <span>Pulp Samurai</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#platforms" data-i18n="nav.platforms">Platforms</a>
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#safety" data-i18n="nav.safety">Safety</a>
+        <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="help.html" data-i18n="nav.help">Help</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+      </nav>
+      <div class="nav-controls">
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="zh-Hans">简体中文</option>
+          <option value="zh-Hant">繁體中文</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="de">Deutsch</option>
+          <option value="fr">Français</option>
+          <option value="es-MX">Español</option>
+        </select>
+        <button id="themeToggle" class="theme-btn" type="button">◐ Auto</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero + Interactive In-Browser Demo -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="hero.eyebrow">Spatial &amp; Motion Blade Action</span>
+          <h1 data-i18n="hero.title">Turn your iPhone into a blade across every Apple screen.</h1>
+          <p class="hero-lead" data-i18n="hero.lead">Swing through 6 global warrior realms on Apple Vision Pro, Mac, and Apple TV—paired over 100Hz local UDP with your iPhone as a haptic motion hilt. Zero ads, zero subscriptions, play safe.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#demo" data-i18n="hero.cta_try">Try the Browser Slice Demo</a>
+            <a class="btn btn-secondary" href="help.html" data-i18n="hero.cta_help">Setup &amp; Safety Guide</a>
+          </div>
+          <div class="trust-strip">
+            <span>✓ <span data-i18n="hero.trust1">Free Trial (Stages 1–2)</span></span>
+            <span>✓ <span data-i18n="hero.trust2">One-Time Unlock · Family Sharing</span></span>
+            <span>✓ <span data-i18n="hero.trust3">100% On-Device Sensors</span></span>
+          </div>
+        </div>
+
+        <div id="demo" class="demo-card">
+          <div class="demo-hud">
+            <span data-i18n="demo.title">Interactive Blade Sandbox</span>
+            <div class="demo-stats">
+              <span><span data-i18n="demo.score">Score</span> <strong id="demoScore">0</strong></span>
+              <span><span data-i18n="demo.combo">Combo</span> <strong id="demoCombo">×0</strong></span>
+            </div>
+          </div>
+          <div class="demo-canvas-wrap">
+            <canvas id="bladeCanvas" aria-label="Interactive fruit slicing demo"></canvas>
+            <div class="demo-hint" data-i18n="demo.hint">Swipe or drag across fruits to slice →</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Platform Showcase -->
+    <section id="platforms">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="plat.eyebrow">One Universal Purchase · Four Native Experiences</span>
+          <h2 data-i18n="plat.title">Built natively for every Apple device you own</h2>
+          <p data-i18n="plat.sub">Adaptive Light and Dark Mode across every screen, real-time Bonjour pairing, and seamless handoff between couch play and spatial sanctuary.</p>
+        </div>
+
+        <div class="showcase-tabs" role="tablist">
+          <button class="tab-btn active" type="button" data-platform="vision" data-i18n="plat.tab_vision">Vision Pro</button>
+          <button class="tab-btn" type="button" data-platform="mac" data-i18n="plat.tab_mac">Mac</button>
+          <button class="tab-btn" type="button" data-platform="tv" data-i18n="plat.tab_tv">Apple TV</button>
+          <button class="tab-btn" type="button" data-platform="ios" data-i18n="plat.tab_ios">iPhone Hilt</button>
+        </div>
+
+        <div class="showcase-stage">
+          <div class="showcase-frame active" data-platform="vision">
+            <div class="showcase-img-wrap">
+              <img src="assets/images/vision-sanctuary.jpg" alt="Pulp Samurai on Apple Vision Pro" />
+            </div>
+            <div class="showcase-copy">
+              <h3 data-i18n="plat.vision_title">Windowless 360° Spatial Sanctuary</h3>
+              <p data-i18n="plat.vision_desc">Auto-enters a borderless 3D realm with Digital Crown progressive immersion, optional Mixed-Reality Wall Portal, hand tracking, and passthrough safety guardian.</p>
+              <div class="chip-row">
+                <span class="chip">visionOS 2.0+</span>
+                <span class="chip">RealityKit</span>
+                <span class="chip">Hand Tracking</span>
+                <span class="chip">Wall Portal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-frame" data-platform="mac">
+            <div class="showcase-img-wrap">
+              <img src="assets/images/mac-light.jpg" alt="Pulp Samurai on Mac in Light Mode" />
+            </div>
+            <div class="showcase-copy">
+              <h3 data-i18n="plat.mac_title">Crisp Native 3D Desktop Dojo</h3>
+              <p data-i18n="plat.mac_desc">Full-bleed RealityKit viewport with mouse/trackpad drag-slashing, keyboard dodges (A/D/S), Esc dojo menu, and adaptive Light &amp; Dark translucent UI.</p>
+              <div class="chip-row">
+                <span class="chip">macOS 15+</span>
+                <span class="chip">Light &amp; Dark UI</span>
+                <span class="chip">GameController</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-frame" data-platform="tv">
+            <div class="showcase-img-wrap">
+              <img src="assets/images/tv-dojo.jpg" alt="Pulp Samurai on Apple TV 4K" />
+            </div>
+            <div class="showcase-copy">
+              <h3 data-i18n="plat.tv_title">Living-Room 4K Party Console</h3>
+              <p data-i18n="plat.tv_desc">Play solo with Siri Remote or gamepads, or pair two iPhones for Couch Co-op and 60s Versus duels. Push 1080×1350 share posters straight to iPhone.</p>
+              <div class="chip-row">
+                <span class="chip">tvOS 26+</span>
+                <span class="chip">Siri Remote</span>
+                <span class="chip">Couch Co-op / Versus</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-frame" data-platform="ios">
+            <div class="showcase-pair">
+              <img src="assets/images/ios-light.jpg" alt="iPhone Hilt Light Mode" />
+              <img src="assets/images/ios-dark.jpg" alt="iPhone Hilt Dark Mode" />
+            </div>
+            <div class="showcase-copy">
+              <h3 data-i18n="plat.ios_title">100Hz Physical Motion Hilt</h3>
+              <p data-i18n="plat.ios_desc">CoreMotion gyroscope streaming, lightsaber ignition animation, multi-material Core Haptics, Left/Right hand mirrored thumb-arc deck, and 1.5s hold anti-misstouch guards.</p>
+              <div class="chip-row">
+                <span class="chip">iOS 17+</span>
+                <span class="chip">100Hz UDP</span>
+                <span class="chip">Core Haptics</span>
+                <span class="chip">Left &amp; Right Grip</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bento Features -->
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="feat.eyebrow">Designed With Craft</span>
+          <h2 data-i18n="feat.title">Precision swordplay meets honest indie software</h2>
+          <p data-i18n="feat.sub">Every system—from swept-blade physics to local audio synthesis—runs locally with zero tracking SDKs.</p>
+        </div>
+        <div class="bento-grid">
+          <div class="bento-card wide">
+            <div class="bento-icon">🌍</div>
+            <h3 data-i18n="feat.f1_t">6 Global Warrior Realms (115→145 BPM)</h3>
+            <p data-i18n="feat.f1_d">Journey from Dawn Bamboo Pavilion and Desert Oasis to Aurora Valhalla, Aegean Storm Temple, Obsidian Volcano, and Celestial Cloud Shrine—each with unique architecture, music scale, and chapter Boss.</p>
+          </div>
+          <div class="bento-card">
+            <div class="bento-icon">⚔️</div>
+            <h3 data-i18n="feat.f2_t">5-Tier Evolving Weapon Forge</h3>
+            <p data-i18n="feat.f2_d">Unlock distinct 3D blade silhouettes: Bamboo Straight Sword, Damascus Scimitar, Obsidian Greatsword, Aurora Rune Blade, and Thunder Twin-Prong Halberd.</p>
+          </div>
+          <div class="bento-card">
+            <div class="bento-icon">📡</div>
+            <h3 data-i18n="feat.f3_t">Zero-Latency Local UDP &amp; SharePlay</h3>
+            <p data-i18n="feat.f3_d">Instant Bonjour discovery over Wi-Fi connects your iPhone hilt at 100Hz. Play remote co-op or 60s versus with friends via FaceTime SharePlay.</p>
+          </div>
+          <div class="bento-card">
+            <div class="bento-icon">🎯</div>
+            <h3 data-i18n="feat.f4_t">6-Axis Skill Radar &amp; Practice Dojo</h3>
+            <p data-i18n="feat.f4_d">Post-run radar charts score Precision, Armor Break, Parry, Footwork, Rhythm, and Focus—plus adaptive invulnerable drills for any weak spot.</p>
+          </div>
+          <div class="bento-card">
+            <div class="bento-icon">◐</div>
+            <h3 data-i18n="feat.f5_t">Adaptive Light &amp; Dark Mode</h3>
+            <p data-i18n="feat.f5_d">Every menu, hilt, and safety sheet seamlessly respects your system appearance day and night with tuned contrast.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Safety Section -->
+    <section id="safety">
+      <div class="container">
+        <div class="safety-section-card">
+          <div class="safety-head">
+            <div>
+              <span class="eyebrow" style="background: var(--bg-card); color: var(--amber);" data-i18n="safety.eyebrow">Play Safe First</span>
+              <h2 data-i18n="safety.title">Clear your space before you swing</h2>
+              <p data-i18n="safety.sub">We built physical safety into the pairing gate, 1.5s hold controls, and Vision Pro passthrough guardian.</p>
+            </div>
+            <a class="btn btn-amber" href="help.html#safety" data-i18n="safety.cta">Read Full Safety Guide →</a>
+          </div>
+          <div class="safety-grid">
+            <div class="safety-item">
+              <h4 data-i18n="safety.s1_t">2m × 2m Clear Area</h4>
+              <p data-i18n="safety.s1_d">Stay clear of TVs, monitors, glass doors, ceiling lights, furniture, pets, and bystanders.</p>
+            </div>
+            <div class="safety-item">
+              <h4 data-i18n="safety.s2_t">Wrist Strap &amp; Firm Grip</h4>
+              <p data-i18n="safety.s2_d">Always use a lanyard on iPhone and swing with light wrist flicks—never hurl your phone toward objects or people.</p>
+            </div>
+            <div class="safety-item">
+              <h4 data-i18n="safety.s3_t">1.5m+ Two-Player Spacing</h4>
+              <p data-i18n="safety.s3_d">In couch co-op or versus mode, keep clear swing lanes so arms, phones, and headsets never collide.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="price.eyebrow">Honest Pricing</span>
+          <h2 data-i18n="price.title">Try free. Unlock once forever.</h2>
+          <p data-i18n="price.sub">No ads, no energy timers, no subscriptions, no dark patterns.</p>
+        </div>
+        <div class="pricing-card">
+          <div class="price-col">
+            <h3 data-i18n="price.free_t">Free Trial</h3>
+            <div class="price-tag" data-i18n="price.free_p">$0</div>
+            <ul class="price-list">
+              <li data-i18n="price.free_1">Stages 1 &amp; 2 completely playable</li>
+              <li data-i18n="price.free_2">Practice Dojo &amp; adaptive drills</li>
+              <li data-i18n="price.free_3">iPhone 100Hz Motion Hilt app included</li>
+            </ul>
+          </div>
+          <div class="price-col featured">
+            <h3 data-i18n="price.full_t">Full Game Unlock</h3>
+            <div class="price-tag" data-i18n="price.full_p">$6.99</div>
+            <ul class="price-list">
+              <li data-i18n="price.full_1">All 6 global warrior realms &amp; chapter bosses</li>
+              <li data-i18n="price.full_2">Endless Runner &amp; Game Center leaderboards</li>
+              <li data-i18n="price.full_3">All 5 weapon tiers &amp; Family Sharing across Apple devices</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faq.title">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.q1">Do I need an Apple Vision Pro to play?</summary>
+            <p data-i18n="faq.a1">No! You can play Pulp Samurai standalone on Mac (mouse/keyboard) or Apple TV (Siri Remote/gamepad), and optionally pair any iPhone as a wireless motion hilt.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q2">Does Pulp Samurai collect personal data or show ads?</summary>
+            <p data-i18n="faq.a2">Never. There are zero ads, zero analytics trackers, and zero accounts. Motion, hand tracking, and local Wi-Fi packets stay strictly on your devices.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq.q3">What if my phone feels unsafe to swing?</summary>
+            <p data-i18n="faq.a3">Always attach a wrist strap, clear 2m × 2m around you, and use gentle wrist flicks. You can also play comfortably with mouse, keyboard, gamepad, or Siri Remote.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.note">Universal Bundle ID: com.luopeike.pulpsamurai · Contact: cameoshell09@gmail.com</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="help.html" data-i18n="nav.help">Help</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
+        <a href="mailto:cameoshell09@gmail.com">cameoshell09@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
