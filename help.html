@@ -11,7 +11,7 @@
   <script src="assets/js/theme.js"></script>
   <script src="assets/js/i18n.js" defer></script>
 </head>
-<body>
+<body data-page="help">
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand" href="index.html">
@@ -27,14 +27,14 @@
       </nav>
       <div class="nav-controls">
         <select id="langSelect" class="lang-select" aria-label="Language">
-          <option value="en">English</option>
+          <option value="en">English (US)</option>
+          <option value="fr">Français</option>
+          <option value="de">Deutsch</option>
+          <option value="es-MX">Español (MX)</option>
           <option value="zh-Hans">简体中文</option>
           <option value="zh-Hant">繁體中文</option>
           <option value="ja">日本語</option>
           <option value="ko">한국어</option>
-          <option value="de">Deutsch</option>
-          <option value="fr">Français</option>
-          <option value="es-MX">Español</option>
         </select>
         <button id="themeToggle" class="theme-btn" type="button">◐ Auto</button>
       </div>
@@ -50,45 +50,45 @@
 
     <div class="doc-body">
       <article id="safety" class="doc-card" style="border-color: color-mix(in srgb, var(--amber) 45%, transparent);">
-        <h2>6-Point Physical &amp; Environment Safety Guide</h2>
-        <p>Please check your surroundings for 5 seconds before every session. Pulp Samurai is designed for smooth wrist flicks—never violent swings.</p>
+        <h2 data-i18n="help.safety.h">6-Point Physical &amp; Environment Safety Guide</h2>
+        <p data-i18n="help.safety.p">Please check your surroundings for 5 seconds before every session. Pulp Samurai is designed for smooth wrist flicks—never violent swings.</p>
         <ul>
-          <li><strong>1. Clear 2m × 2m Around You:</strong> Move away from TVs, monitors, glass doors, ceiling lamps, coffee tables, pets, and bystanders.</li>
-          <li><strong>2. Wrist Strap &amp; Firm Grip:</strong> When using iPhone as a motion hilt, always attach a wrist strap or lanyard and hold tightly. Never let go or hurl your phone toward objects or people.</li>
-          <li><strong>3. Spatial Awareness on Vision Pro:</strong> Play on a flat, obstacle-free floor away from stairs and balconies. Pause immediately if the passthrough safety ring appears.</li>
-          <li><strong>4. Two-Player Safe Spacing (1.5m+):</strong> In Couch Co-op or 60s Versus, stand at least 1.5 meters apart with separate swing lanes to prevent colliding arms, phones, or headsets.</li>
-          <li><strong>5. Rest Breaks &amp; Accessibility No-Duck:</strong> Stop immediately if you feel dizzy, eye strain, or wrist soreness. Enable <em>No-Duck Accessibility Mode</em> in Settings to slice overhead beams without bending down.</li>
-          <li><strong>6. Adult Supervision:</strong> Children should play only under adult supervision after clearing the area and securing a wrist strap.</li>
+          <li data-i18n="help.safety.1">1. Clear 2m × 2m Around You: Move away from TVs, monitors, glass doors, ceiling lamps, coffee tables, pets, and bystanders.</li>
+          <li data-i18n="help.safety.2">2. Wrist Strap &amp; Firm Grip: Always attach a wrist strap or lanyard when using iPhone as a motion hilt. Never let go or hurl your phone toward objects or people.</li>
+          <li data-i18n="help.safety.3">3. Spatial Awareness on Vision Pro: Play on a flat, obstacle-free floor away from stairs and balconies. Pause immediately if the passthrough safety ring appears.</li>
+          <li data-i18n="help.safety.4">4. Two-Player Safe Spacing (1.5m+): In Couch Co-op or 60s Versus, stand at least 1.5 meters apart with separate swing lanes.</li>
+          <li data-i18n="help.safety.5">5. Rest Breaks &amp; Accessibility No-Duck: Stop immediately if you feel dizzy, eye strain, or wrist soreness. Enable No-Duck Mode in Settings to slice overhead beams without bending down.</li>
+          <li data-i18n="help.safety.6">6. Adult Supervision: Children should play only under adult supervision after clearing the area and securing a wrist strap.</li>
         </ul>
       </article>
 
       <article class="doc-card">
-        <h2>Pairing Your iPhone Motion Hilt (Bonjour + 100Hz UDP)</h2>
+        <h2 data-i18n="help.pair.h">Pairing Your iPhone Motion Hilt (Bonjour + 100Hz UDP)</h2>
         <ul>
-          <li>Ensure your iPhone and your host device (Vision Pro, Mac, or Apple TV) are connected to the same Wi-Fi network.</li>
-          <li>Allow <strong>Local Network</strong> access when prompted by iOS / macOS / tvOS / visionOS.</li>
-          <li>Open Pulp Samurai on your host first, then open Pulp Samurai on iPhone, read and toggle the Safety Checklist, and tap your host under <em>Nearby Pulp Samurai Hosts</em>.</li>
-          <li>If automatic discovery doesn’t appear on a restricted guest Wi-Fi, expand <strong>Manual Host IP</strong> and enter the host’s local IP address (default UDP port <code>29876</code>).</li>
-          <li>In combat, bottom buttons (<em>Calibrate</em> and <em>Disconnect</em>) require a continuous <strong>1.5-second hold</strong> to prevent accidental palm taps.</li>
+          <li data-i18n="help.pair.1">Ensure your iPhone and your host device (Vision Pro, Mac, or Apple TV) are connected to the same Wi-Fi network.</li>
+          <li data-i18n="help.pair.2">Allow Local Network access when prompted by iOS, macOS, tvOS, or visionOS.</li>
+          <li data-i18n="help.pair.3">Open Pulp Samurai on your host first, then on iPhone, read and toggle the Safety Checklist, and tap your host under Nearby Pulp Samurai Hosts.</li>
+          <li data-i18n="help.pair.4">On restricted guest Wi-Fi, expand Manual Host IP and enter the host’s local IP address (default UDP port 29876).</li>
+          <li data-i18n="help.pair.5">During combat, bottom buttons (Calibrate and Disconnect) require a continuous 1.5-second hold to prevent accidental palm taps.</li>
         </ul>
       </article>
 
       <article class="doc-card">
-        <h2>Platform Controls</h2>
-        <h3>Apple Vision Pro</h3>
-        <p>Hand tracking anchors your blade automatically (with optional iPhone hilt pairing). Flip your non-dominant palm upward or pinch the sanctuary pill to open the menu, change immersion modes (Progressive / Full 360° / Wall Portal), or start SharePlay.</p>
-        <h3>Mac</h3>
-        <p>Drag across the viewport with your mouse or trackpad to slash. Press <code>A</code>/<code>D</code> (or Arrow keys) to lean left/right, <code>S</code>/Down to duck, <code>Space</code>/<code>Q</code>/<code>E</code> for directional strikes, and <code>Esc</code> or <code>⌘M</code> for the Dojo Menu.</p>
-        <h3>Apple TV</h3>
-        <p>Tap Select on Siri Remote to slash, press Left/Right/Down to dodge, Up for diagonal slash, and Play/Pause to open the Living-Room Dojo Menu. Extended gamepads (DualSense, Xbox, MFi) use the right thumbstick for 4-way directional cuts and left stick for dodges.</p>
-        <h3>iPhone Motion Hilt</h3>
-        <p>Mirror the ergonomic one-handed thumb-arc deck between Right Hand and Left Hand in one tap. Switch unlocked weapons, jump stages, pause, and dodge from the lower thumb drawer while swinging naturally.</p>
+        <h2 data-i18n="help.ctrl.h">Platform Controls</h2>
+        <h3 data-i18n="help.ctrl.vision_h">Apple Vision Pro</h3>
+        <p data-i18n="help.ctrl.vision_p">Hand tracking anchors your blade automatically (with optional iPhone hilt pairing). Flip your non-dominant palm upward or pinch the sanctuary pill to open the menu, change immersion modes, or start SharePlay.</p>
+        <h3 data-i18n="help.ctrl.mac_h">Mac</h3>
+        <p data-i18n="help.ctrl.mac_p">Drag across the viewport with your mouse or trackpad to slash. Press A/D (or Arrow keys) to lean left/right, S/Down to duck, Space/Q/E for directional strikes, and Esc or ⌘M for the Dojo Menu.</p>
+        <h3 data-i18n="help.ctrl.tv_h">Apple TV</h3>
+        <p data-i18n="help.ctrl.tv_p">Tap Select on Siri Remote to slash, press Left/Right/Down to dodge, Up for diagonal slash, and Play/Pause to open the Living-Room Dojo Menu. Extended gamepads use the right thumbstick for 4-way cuts and left stick for dodges.</p>
+        <h3 data-i18n="help.ctrl.ios_h">iPhone Motion Hilt</h3>
+        <p data-i18n="help.ctrl.ios_p">Mirror the ergonomic one-handed thumb-arc deck between Right Hand and Left Hand in one tap. Switch unlocked weapons, jump stages, pause, and dodge from the lower thumb drawer while swinging naturally.</p>
       </article>
 
       <article class="doc-card">
-        <h2>Purchases, Restore &amp; Contact Support</h2>
-        <p>Stages 1 &amp; 2 are free forever. The optional one-time <strong>Full Game Unlock</strong> unlocks all 6 realms, Endless mode, Game Center leaderboards, and all 5 weapon tiers with Family Sharing. Tap <strong>Restore Purchases</strong> on any device signed into the same Apple Account.</p>
-        <p>Need help or found a bug? Email us anytime at <a href="mailto:cameoshell09@gmail.com">cameoshell09@gmail.com</a>.</p>
+        <h2 data-i18n="help.buy.h">Purchases, Restore &amp; Contact Support</h2>
+        <p data-i18n="help.buy.p1">Stages 1 &amp; 2 are free forever. The optional one-time Full Game Unlock unlocks all 6 realms, Endless mode, Game Center leaderboards, and all 5 weapon tiers with Family Sharing. Tap Restore Purchases on any device signed into the same Apple Account.</p>
+        <p><span data-i18n="help.buy.p2">Need help or found a bug? Email us anytime at</span> <a href="mailto:cameoshell09@gmail.com">cameoshell09@gmail.com</a>.</p>
       </article>
     </div>
   </main>
@@ -97,7 +97,7 @@
     <div class="container footer-inner">
       <span data-i18n="footer.note">Universal Bundle ID: com.luopeike.pulpsamurai · Contact: cameoshell09@gmail.com</span>
       <div class="footer-links">
-        <a href="index.html">Home</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
         <a href="help.html" data-i18n="nav.help">Help</a>
         <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
         <a href="mailto:cameoshell09@gmail.com">cameoshell09@gmail.com</a>
