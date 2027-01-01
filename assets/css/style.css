@@ -612,3 +612,17 @@ details.faq-item p { margin: 10px 0 0; color: var(--text-muted); font-size: 0.94
   background: var(--bg-subtle, rgba(128, 128, 128, 0.12));
   color: var(--text-muted);
 }
+.dl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 22px;
+}
+.dl-grid .download-card {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+}
+.dl-grid .download-actions {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
